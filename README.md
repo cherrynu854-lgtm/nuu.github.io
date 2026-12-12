@@ -9,7 +9,7 @@
 # Education
 * San Private High School 
 * Bachelor of Business Administration (BBA) International College, Payap University Chiang Mai, Thailand
-  
+   
 # Experience
 * Volunteer – Environmental Care Volunteer Project
 * Festival Staff – Chiang Mai CAD Khomloy Sky Lanterns Festival
