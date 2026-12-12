@@ -1,4 +1,3 @@
-# nuu.github.io
 # _Cherry Nu_
 > _International Business Management Student_<br />
 > Payap University, Department of international Business Management<br />
