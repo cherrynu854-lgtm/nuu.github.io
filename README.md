@@ -7,7 +7,7 @@
 > As a second-year International Business Management student at Payap University, I am interested in developing my knowledge of business and management. I value responsibility, teamwork, and continuous learning. I am eager to gain practical experience, improve my communication skills, and prepare for future career opportunities.
 
 # Education
-* San Private High School
+* San Private High School 
 * Bachelor of Business Administration (BBA) International College, Payap University Chiang Mai, Thailand
   
 # Experience
